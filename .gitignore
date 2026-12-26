@@ -1,0 +1,16 @@
+# local state and backups of KiCad
+fp-info-cache
+*-bak
+*.lck
+*.kicad_prl
+# third-party pictures kept for reading only (see README, "Sources")
+reference/
+# made again by output_job.sh
+*.zip
+*.xml
+*_cpl_top.csv
+*_cpl_bot.csv
+VERA32-C64KBD-ADAPTER.csv
+*-JLCPCB-*.csv
+images/*.step
+images/*.wrl

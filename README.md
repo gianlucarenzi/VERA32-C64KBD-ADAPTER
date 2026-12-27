@@ -125,3 +125,9 @@ The pinout is from the matrix diagram of Simon Inns (2010), as it is shown on
 (<https://www.c64-wiki.com/wiki/Keyboard>). On RESTORE the sources differ: the diagram has it as a switch of its own between the
 pins 1 and 3, the sketch reads it as a cell of the matrix; this adapter follows the diagram. The pictures of the site are not
 in this repository: they belong to their authors.
+
+## Licence
+
+GNU General Public License, version 3, as for VERA32 itself: the text is in `LICENSE`. It covers the schematic, the PCB, the
+libraries made for this project and the scripts. The pictures and sketches named under Sources belong to their authors and are
+not part of it.

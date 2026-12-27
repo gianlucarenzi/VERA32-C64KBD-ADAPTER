@@ -19,7 +19,7 @@
       (value "C64 KEYBOARD")
       (footprint Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical)
       (datasheet ~)
-      (libsource (lib C64KBD) (part J_C64_KEYBOARD_20) (description ""))
+      (libsource (lib RetroBitLab) (part CONN_C64KBD_1x20) (description "Commodore 64 keyboard connector, 1 x 20 pins, 2.54 mm (pin 2 has no hole); the pins are named as the lines of the keyboard matrix"))
       (sheetpath (names /) (tstamps /))
       (tstamp 5FE0A002))
     (comp (ref J3)
@@ -39,10 +39,22 @@
       (sheetpath (names /) (tstamps /))
       (tstamp 6B30CFB7)))
   (libparts
-    (libpart (lib C64KBD) (part J_C64_KEYBOARD_20)
+    (libpart (lib Connector_Generic) (part Conn_01x02)
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (docs ~)
+      (footprints
+        (fp Connector*:*_1x??_*))
       (fields
         (field (name Reference) J)
-        (field (name Value) J_C64_KEYBOARD_20)
+        (field (name Value) Conn_01x02))
+      (pins
+        (pin (num 1) (name Pin_1) (type passive))
+        (pin (num 2) (name Pin_2) (type passive))))
+    (libpart (lib RetroBitLab) (part CONN_C64KBD_1x20)
+      (description "Commodore 64 keyboard connector, 1 x 20 pins, 2.54 mm (pin 2 has no hole); the pins are named as the lines of the keyboard matrix")
+      (fields
+        (field (name Reference) J)
+        (field (name Value) CONN_C64KBD_1x20)
         (field (name Footprint) Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical))
       (pins
         (pin (num 1) (name RESTORE_I) (type passive))
@@ -65,17 +77,6 @@
         (pin (num 18) (name PA2) (type passive))
         (pin (num 19) (name PA1) (type passive))
         (pin (num 20) (name PA7) (type passive))))
-    (libpart (lib Connector_Generic) (part Conn_01x02)
-      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
-      (docs ~)
-      (footprints
-        (fp Connector*:*_1x??_*))
-      (fields
-        (field (name Reference) J)
-        (field (name Value) Conn_01x02))
-      (pins
-        (pin (num 1) (name Pin_1) (type passive))
-        (pin (num 2) (name Pin_2) (type passive))))
     (libpart (lib RetroBitLab) (part CONN_FFC_01x32)
       (description "32 pin FFC/FPC connector, 1.25 mm pitch, right angle, top contact, through hole (Molex 52044-3245 compatible), LCSC C395296")
       (docs https://www.lcsc.com/datasheet/C395296.pdf)
@@ -122,8 +123,6 @@
         (pin (num 31) (name ~) (type passive))
         (pin (num 32) (name ~) (type passive)))))
   (libraries
-    (library (logical C64KBD)
-      (uri /home/debian/Progetti/VERA32-C64KBD-ADAPTER/C64KBD.lib))
     (library (logical Connector_Generic)
       (uri /tmp/.mount_kicad5DrjpQR/usr/share/kicad/library/Connector_Generic.lib))
     (library (logical RetroBitLab)

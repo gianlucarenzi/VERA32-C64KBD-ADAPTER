@@ -344,7 +344,7 @@ echo "Creating PDF..."
 EEPLOT_FILES=(
     ${KICAD5_SYMBOLS}/Connector_Generic.lib
     ${KICAD5_SYMBOLS}/power.lib
-    $(pwd)/C64KBD.lib
+    ${KILIBPATH}/RetroBitLab.lib
     ${PCBNAME}.sch
 )
 # Should the table of contents still fail (e.g. an eeplot built without

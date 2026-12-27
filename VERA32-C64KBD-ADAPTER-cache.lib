@@ -1,11 +1,30 @@
 EESchema-LIBRARY Version 2.4
 #encoding utf-8
 #
-# C64KBD_J_C64_KEYBOARD_20
+# Connector_Generic_Conn_01x02
 #
-DEF C64KBD_J_C64_KEYBOARD_20 J 0 40 Y Y 1 F N
+DEF Connector_Generic_Conn_01x02 J 0 40 Y N 1 F N
+F0 "J" 0 100 50 H V C CNN
+F1 "Connector_Generic_Conn_01x02" 0 -200 50 H V C CNN
+F2 "" 0 0 50 H I C CNN
+F3 "" 0 0 50 H I C CNN
+$FPLIST
+ Connector*:*_1x??_*
+$ENDFPLIST
+DRAW
+S -50 -95 0 -105 1 1 6 N
+S -50 5 0 -5 1 1 6 N
+S -50 50 50 -150 1 1 10 f
+X Pin_1 1 -200 0 150 R 50 50 1 1 P
+X Pin_2 2 -200 -100 150 R 50 50 1 1 P
+ENDDRAW
+ENDDEF
+#
+# RetroBitLab_CONN_C64KBD_1x20
+#
+DEF RetroBitLab_CONN_C64KBD_1x20 J 0 40 Y Y 1 F N
 F0 "J" 350 100 50 H V C CNN
-F1 "C64KBD_J_C64_KEYBOARD_20" 350 -2050 50 H V C CNN
+F1 "RetroBitLab_CONN_C64KBD_1x20" 350 -2050 50 H V C CNN
 F2 "Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical" 0 0 50 H I C CNN
 F3 "" 0 0 50 H I C CNN
 DRAW
@@ -30,25 +49,6 @@ X PB6 6 -300 -500 300 R 50 50 1 1 P
 X PB5 7 -300 -600 300 R 50 50 1 1 P
 X PB4 8 -300 -700 300 R 50 50 1 1 P
 X PB7 9 -300 -800 300 R 50 50 1 1 P
-ENDDRAW
-ENDDEF
-#
-# Connector_Generic_Conn_01x02
-#
-DEF Connector_Generic_Conn_01x02 J 0 40 Y N 1 F N
-F0 "J" 0 100 50 H V C CNN
-F1 "Connector_Generic_Conn_01x02" 0 -200 50 H V C CNN
-F2 "" 0 0 50 H I C CNN
-F3 "" 0 0 50 H I C CNN
-$FPLIST
- Connector*:*_1x??_*
-$ENDFPLIST
-DRAW
-S -50 -95 0 -105 1 1 6 N
-S -50 5 0 -5 1 1 6 N
-S -50 50 50 -150 1 1 10 f
-X Pin_1 1 -200 0 150 R 50 50 1 1 P
-X Pin_2 2 -200 -100 150 R 50 50 1 1 P
 ENDDRAW
 ENDDEF
 #

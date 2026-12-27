@@ -16,7 +16,7 @@ real C64 keyboard. What is checked, is checked on the PC (see "What is checked")
 |---|---|
 | Board | 2 layers, 22.5 x 55 mm, revision 1.0 |
 | Design | KiCad 5 (schematic and PCB) |
-| Parts | J1 FFC connector 1.25 mm, 32 pins (Molex 52044/52045-3245 footprint); J2 1 x 20 male pin header 2.54 mm; J3 1 x 2 pin header (LED) |
+| Parts | J1 FFC connector 1.25 mm, 32 pins (Molex 52044-3245 footprint, right angle, top contact, LCSC C395296: the same connector as at the keyboard end of the cable); J2 1 x 20 male pin header 2.54 mm; J3 1 x 2 pin header (LED) |
 
 ## How it is wired
 
@@ -71,13 +71,13 @@ look at the keyboard before connecting, and mark pin 1 of J2 on the silkscreen i
 | File | What |
 |---|---|
 | `VERA32-C64KBD-ADAPTER.sch`, `.kicad_pcb`, `.pro`, `.net` | the KiCad 5 project |
-| `C64KBD.lib`, `sym-lib-table`, `VERA32-C64KBD-ADAPTER-cache.lib` | the symbols of J1 (J18, 32 pins named as on the VERA32 board) and J2 (the keyboard, with the PA/PB names) |
+| `VERA32-C64KBD-ADAPTER-cache.lib` | the copies of the symbols that the schematic uses. All of them come from a library: J1 is `RetroBitLab:CONN_FFC_01x32`, J2 (the keyboard, pins named as the PA/PB lines) is `RetroBitLab:CONN_C64KBD_1x20`, J3 `Connector_Generic:Conn_01x02` (the project has no library of its own) |
 | `VERA32-C64KBD-ADAPTER.pdf` | the schematic |
 | `production/` | Gerber and drill files, to send to the board maker |
 | `images/` | the 3D views and the copper layers; `ibom/ibom.html` is the interactive BOM |
 | `output_job.sh`, `ibom.config.ini` | makes all the files above from the project (below) |
 | `tools/check_nets.py` | reads the schematic back, works out its nets and compares them with `hardware/c64-keyboard-wiring.csv` of the VERA32 repository |
-| `tools/gen_sch.py` | wrote the first draft of the schematic and its libraries from one table of pins. **Do not run it on the project as it is now**: it writes the schematic again and loses what was changed in KiCad since |
+| `tools/gen_sch.py` | wrote the first draft of the schematic and its libraries from one table of pins (with a `C64KBD.lib` that the project no longer has: J1 and J2 are now symbols of RetroBitLab). **Do not run it on the project as it is now**: it writes the schematic again and loses what was changed in KiCad since |
 
 ## Making the files
 
@@ -113,9 +113,9 @@ against the same table (`tools/check_nets.py`). The layout of the PCB has no tes
 
 * Which end of the socket of the keyboard is pin 1.
 * The polarity of the cable of the LED.
-* The contact side and the type of the FFC connector and of the cable: the footprint of J1 is the 52045-3245, and J18 of the
-  VERA32 board is now the vertical Molex 52045-3245 too (hand-soldered, not assembled by JLCPCB). The contact side of both
-  ends must suit the cable that is used: not checked.
+* The contact side and the type of the FFC connector and of the cable: J1 is the right angle Molex 52044-3245, as at the keyboard end,
+  while J18 of the VERA32 board is the vertical Molex 52045-3245 (hand-soldered, not assembled by JLCPCB). The contact side
+  of every end must suit the cable that is used: not checked.
 * The time that KEEB waits before it reads a row (20 us) with the capacitance of a C64 keyboard: not measured.
 
 ## Sources

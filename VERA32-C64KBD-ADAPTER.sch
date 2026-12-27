@@ -14,7 +14,7 @@ Comment3 "Not built, not run on a board"
 Comment4 ""
 $EndDescr
 $Comp
-L C64KBD:J_C64_KEYBOARD_20 J2
+L RetroBitLab:CONN_C64KBD_1x20 J2
 U 1 1 5FE0A002
 P 8000 1200
 F 0 "J2" H 8335 1335 50  0000 C CNN
@@ -289,7 +289,7 @@ Pinout: matrix diagram of Simon Inns\n(2010), checked against the program\nomiq/
 Text Notes 5835 5640 0    50   ~ 0
 J3: the LED of the C64 case. KBD_LED is\nthe 5 V through R73 (220 ohm) on the\nVERA32 board. Pin 1 is the anode: the\npolarity of that cable is not known,\ncheck it before connecting.
 Text Notes 900  6700 0    50   ~ 0
-Library: C64KBD.lib (J1 and J2), Connector_Generic and power of KiCad 5. PCB: not drawn yet. The footprints are in the fields of J1, J2 and J3.
+Library: RetroBitLab (J1 and J2), Connector_Generic and power of KiCad 5. PCB: not drawn yet. The footprints are in the fields of J1, J2 and J3.
 Wire Wire Line
 	3810 1400 3810 1385
 Connection ~ 3810 1400

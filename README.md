@@ -113,8 +113,9 @@ against the same table (`tools/check_nets.py`). The layout of the PCB has no tes
 
 * Which end of the socket of the keyboard is pin 1.
 * The polarity of the cable of the LED.
-* The contact side and the type of the FFC connector (52044 or 52045) and of the cable: the footprint of J1 is the 52045-3245;
-  the VERA32 board has the 52044-3245 on J18. Choose by the cable that is used.
+* The contact side and the type of the FFC connector and of the cable: the footprint of J1 is the 52045-3245, and J18 of the
+  VERA32 board is now the vertical Molex 52045-3245 too (hand-soldered, not assembled by JLCPCB). The contact side of both
+  ends must suit the cable that is used: not checked.
 * The time that KEEB waits before it reads a row (20 us) with the capacitance of a C64 keyboard: not measured.
 
 ## Sources

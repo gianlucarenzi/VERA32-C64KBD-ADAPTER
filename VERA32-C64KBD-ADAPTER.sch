@@ -14,17 +14,6 @@ Comment3 "Not built, not run on a board"
 Comment4 ""
 $EndDescr
 $Comp
-L C64KBD:J18_FFC_32 J1
-U 1 1 5FE0A001
-P 2600 1200
-F 0 "J1" H 2220 1300 50  0000 C CNN
-F 1 "J18_FFC_32" H 2250 4450 50  0000 C CNN
-F 2 "RetroBitLab:MOLEX-FFC-1.25mm-RA-52045-3245" H 2600 1200 50  0001 C CNN
-F 3 "~" H 2600 1200 50  0001 C CNN
-	1    2600 1200
-	1    0    0    -1  
-$EndComp
-$Comp
 L C64KBD:J_C64_KEYBOARD_20 J2
 U 1 1 5FE0A002
 P 8000 1200
@@ -154,7 +143,7 @@ L power:GND #PWR03
 U 1 1 5FE0A006
 P 3400 3600
 F 0 "#PWR03" H 3400 3850 50  0001 C CNN
-F 1 "GND" H 3400 3750 50  0000 C CNN
+F 1 "GND" H 3505 3590 50  0000 C CNN
 F 2 "" H 3400 3600 50  0001 C CNN
 F 3 "" H 3400 3600 50  0001 C CNN
 	1    3400 3600
@@ -172,7 +161,7 @@ L power:GND #PWR04
 U 1 1 5FE0A007
 P 3400 4200
 F 0 "#PWR04" H 3400 4450 50  0001 C CNN
-F 1 "GND" H 3400 4350 50  0000 C CNN
+F 1 "GND" H 3500 4200 50  0000 C CNN
 F 2 "" H 3400 4200 50  0001 C CNN
 F 3 "" H 3400 4200 50  0001 C CNN
 	1    3400 4200
@@ -186,7 +175,7 @@ L power:GND #PWR05
 U 1 1 5FE0A008
 P 7200 1200
 F 0 "#PWR05" H 7200 1450 50  0001 C CNN
-F 1 "GND" H 7200 1350 50  0000 C CNN
+F 1 "GND" H 7195 1255 50  0000 C CNN
 F 2 "" H 7200 1200 50  0001 C CNN
 F 3 "" H 7200 1200 50  0001 C CNN
 	1    7200 1200
@@ -297,11 +286,23 @@ Text Notes 8900 2100 0    50   ~ 0
 RESTORE is a switch of its own between\nthe pins 1 and 3 of the keyboard (lines\nI and 8): pin 1 to GND, pin 3 to\nKBD_START. Pins 2 and 4: not connected.
 Text Notes 8900 2800 0    50   ~ 0
 Pinout: matrix diagram of Simon Inns\n(2010), checked against the program\nomiq/c64-keyboard-USB.
-Text Notes 6000 5250 0    50   ~ 0
+Text Notes 5835 5640 0    50   ~ 0
 J3: the LED of the C64 case. KBD_LED is\nthe 5 V through R73 (220 ohm) on the\nVERA32 board. Pin 1 is the anode: the\npolarity of that cable is not known,\ncheck it before connecting.
 Text Notes 900  6700 0    50   ~ 0
 Library: C64KBD.lib (J1 and J2), Connector_Generic and power of KiCad 5. PCB: not drawn yet. The footprints are in the fields of J1, J2 and J3.
 Wire Wire Line
 	3810 1400 3810 1385
 Connection ~ 3810 1400
+$Comp
+L RetroBitLab:CONN_FFC_01x32 J1
+U 1 1 6B30CFB7
+P 2500 1200
+F 0 "J1" H 2525 1330 50  0000 C CNN
+F 1 "CONN_FFC_01x32" V 2770 -655 50  0000 C CNN
+F 2 "RetroBitLab:MOLEX-FFC-1.25mm-RA-52044-3245" H 2500 1200 50  0001 C CNN
+F 3 "https://www.lcsc.com/datasheet/C395296.pdf" H 2500 1200 50  0001 C CNN
+F 4 "C395296" H 2500 1200 50  0001 C CNN "LCSC"
+	1    2500 1200
+	-1   0    0    -1  
+$EndComp
 $EndSCHEMATC
